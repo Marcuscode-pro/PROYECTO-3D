@@ -65,7 +65,7 @@ public static class Prototype1Setup
     }
 
     // Agrega (o reajusta) un Box Collider en la raíz que envuelve todo el modelo del vehículo.
-    static void AddBoxCollider(GameObject player)
+    internal static void AddBoxCollider(GameObject player)
     {
         var box = player.GetComponent<BoxCollider>();
         if (box == null) box = Undo.AddComponent<BoxCollider>(player);
